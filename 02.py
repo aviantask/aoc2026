@@ -1,6 +1,7 @@
 import sys
+from itertools import pairwise
 
-input = sys.argv[1]
+input_path = sys.argv[1]
 
 waypoints = {'r':0, 'o':1, 'y':2, 'g':3, 'b':4, 'v':5}
 
@@ -14,13 +15,12 @@ def distance(start, end):
 
 
 def solve1(program):
-    total = distance(0, waypoints[program[0]])
-    for i in range(1, len(program)):
-        total += distance( waypoints[program[i-1]], waypoints[program[i]] )
-    return total
+    return sum(
+            distance(waypoints[start], waypoints[end]) for start, end in pairwise('r'+program)
+    )
 
 
-with open(input, 'r') as f:
-    proograms = [line.strip() for line in f]
-    for p in proograms:
+with open(input_path, 'r') as f:
+    programs = [line.strip() for line in f]
+    for p in programs:
         print('part 1:', solve1(p))
