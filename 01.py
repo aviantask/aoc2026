@@ -6,10 +6,15 @@ input = sys.argv[1]
 
 def solve1(nums):
     freqs = Counter(nums)
-    result = prod( [t[0] for t in freqs.most_common(3)] )
-    print('part 1:', result)
+    return prod( [t[0] for t in freqs.most_common(3)] )
+
+
+def solve2(nums):
+    freqs = Counter(nums)
+    return prod( [ t[0] for t in freqs.most_common()[-3:] ] )
 
 
 with open(input, 'r') as f:
     nums = [int(line.strip()) for line in f]
-    solve1(nums)
+    print('part 1:', solve1(nums))
+    print('part 2:', solve2(nums))
