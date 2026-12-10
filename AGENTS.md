@@ -1,10 +1,9 @@
 # Advent of Code 2026
 
-We are solving Advent of Code 2026 puzzles with two priorities.
+Extract the mathematical problem from the story. Identify the structures, relationships, and invariants that determine the answer, then derive a simple solution.
 
-- **Work directly with the data.** Use the puzzle data as presented and model only what the algorithm needs. Favor memory-efficient representations and CPU-friendly access patterns while keeping the solution clear.
-- **Make the mathematics explicit.** Extract the mathematical or algorithmic problem from the story. Derive a simple, elegant solution at that level, then translate it into data structures and algorithms.
+Express the solution with idiomatic code that mirrors the mathematical structure. For example, a mapping from ID to frequency fits a Python `dict` or `Counter`.
 
 ## Optional Socratic tutoring
 
-Use `$socratic-tutor` when the user asks for Socratic tutoring. Work through the mathematical formulation and reasoning together first, then iterate on the data representation, algorithm, and implementation. The user can skip or stop tutoring at any point.
+Use `$socratic-tutor` when the user asks for Socratic tutoring. Work through the mathematical formulation and reasoning together first, then iterate on how to express the solution in code. The user can skip or stop tutoring at any point.
